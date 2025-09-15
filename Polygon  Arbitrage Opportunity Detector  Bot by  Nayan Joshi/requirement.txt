@@ -1,0 +1,31 @@
+# Polygon Arbitrage Opportunity Detector Bot - Rust Requirements
+
+# Async runtime for concurrency
+tokio = 1 (with features: full)
+
+# Ethereum / Polygon interaction (JSON-RPC, ABIs, contracts)
+ethers = 2 (with features: abigen, rustls)
+
+# Environment configuration
+dotenvy = 0.15
+
+# Serialization / Deserialization
+serde = 1 (with features: derive)
+serde_json = 1
+
+# Logging
+log = 0.4
+env_logger = 0.11
+
+# Error handling
+anyhow = 1.0
+
+# SQLite Database support
+sqlx = 0.7 (with features: sqlite, runtime-tokio-native-tls)
+
+# Timestamps
+chrono = 0.4
+
+This .txt file is for documentation/reference only, because Rust doesn’t install from .txt files.
+You would still use cargo build to install everything, since Cargo reads dependencies from Cargo.toml.
+But having this .txt file in your repo (maybe as REQUIREMENTS.txt) is useful for reviewers to quickly see what crates (libraries) are required

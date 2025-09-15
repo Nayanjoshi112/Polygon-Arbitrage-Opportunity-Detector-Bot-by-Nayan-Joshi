@@ -1,0 +1,13 @@
+rpc_url = "https://polygon-rpc.com/"
+poll_interval_secs = 10            
+trade_amount_weth = "0.1"          
+min_profit_usdc = "1.0"            
+simulated_gas_usdc = "0.5"         
+
+
+dex_a_router = "0xa5E0829CaCEd8fFDD4De3c43696c57F7D7A678ff"  
+dex_b_router = "0x1b02da8cb0d097eb8d57a175b88c7d8b47997506"  
+
+
+weth_address = "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619"
+usdc_address = "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174"   
